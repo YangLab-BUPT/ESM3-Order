@@ -1,0 +1,14 @@
+/data/
+/weights/
+/artifacts/
+/outputs/
+__pycache__/
+*.py[cod]
+*.log
+*.pt
+*.safetensors
+*.npz
+.env*
+.venv/
+.ipynb_checkpoints/
+.DS_Store

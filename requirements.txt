@@ -1,0 +1,8 @@
+biopython
+esm
+numpy
+peft
+scikit-learn
+torch
+tqdm
+transformers
